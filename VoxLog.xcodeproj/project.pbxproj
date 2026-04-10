@@ -1,0 +1,544 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03614E23E6181FB3C3F1990A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEC3BA65590F0D757AF9B854 /* Assets.xcassets */; };
+		0B1B16D29EE384E77E126C34 /* CallsignExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FDAB9EEB3EE9418FB018BD0 /* CallsignExtractor.swift */; };
+		17A858832448B6F25307D0AF /* BandLookup.swift in Sources */ = {isa = PBXBuildFile; fileRef = A775E07BBBBF5F9137EEDB0A /* BandLookup.swift */; };
+		19AB22CF952CE93BCF5F4EB1 /* SessionSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B4655D6DDFECDE630439427 /* SessionSetupView.swift */; };
+		1A149F337253D12C3EE0430A /* CallsignExtractorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6B8A4D023DAC4F5832A5C81 /* CallsignExtractorTests.swift */; };
+		266FAE1DFED714B35E23A54B /* BandLookupTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 774047CB9DC8F44556FC440C /* BandLookupTests.swift */; };
+		38F5DF97FB06C076BBBEF8CF /* POTALog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53F041295F30754122C2B77B /* POTALog.swift */; };
+		3A66583691EF9B17AB332D3F /* TranscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F87DB33569335C321240ADE /* TranscriptionView.swift */; };
+		64B52DC1205633504DBDE385 /* TranscriptionResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F814EDDCFD1CB2B050F103C /* TranscriptionResult.swift */; };
+		6B9B68977152B0948124C2AA /* ADIFFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67450E80A3EA93F6A388ADFF /* ADIFFormatter.swift */; };
+		706A757C03B91FE9DF3824B8 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9DF9DFC90ABF14A86FD8177 /* ExportView.swift */; };
+		7525F3D3BF1C1DAB3AAD11B9 /* AudioCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8D618CD97DD297ED1132F11 /* AudioCaptureService.swift */; };
+		7CBD2A5270D22373ED91E115 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7934A65769964A77A98A4F31 /* ContentView.swift */; };
+		818AC6702FAD7B3676A0CC13 /* QSOEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF98B48BE16C92DCF4BBDCD /* QSOEntry.swift */; };
+		81E961AE883FEA1148B8FD14 /* POTASession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4D3FB634562AFFA1D7A8605 /* POTASession.swift */; };
+		A0F59F3AEA824D25C9464C79 /* TranscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D839ED9DF2B196CD9116544 /* TranscriptionService.swift */; };
+		E0C265B64A0F95E06905AF80 /* WhisperKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5DC4750F044A02E9FA82BE3A /* WhisperKit */; };
+		F33806DEA7A90C03F71815C1 /* LogListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BDBCFA820189CB9D44D93D1 /* LogListView.swift */; };
+		F60D9A095061CAAF736865E8 /* ADIFFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D3A38AD749A454571214D9C /* ADIFFormatterTests.swift */; };
+		FD116D20B0837387BD89EDBF /* VoxLogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E53F0BBE70E430CC0469D17 /* VoxLogApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8158C7026E2DAA921D7F9369 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5341B219C400AEADC762CE05 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9B6D3848A6E7EF8D30641CE0;
+			remoteInfo = VoxLog;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0D839ED9DF2B196CD9116544 /* TranscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptionService.swift; sourceTree = "<group>"; };
+		1FDAB9EEB3EE9418FB018BD0 /* CallsignExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallsignExtractor.swift; sourceTree = "<group>"; };
+		4BDBCFA820189CB9D44D93D1 /* LogListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogListView.swift; sourceTree = "<group>"; };
+		53F041295F30754122C2B77B /* POTALog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = POTALog.swift; sourceTree = "<group>"; };
+		5B4655D6DDFECDE630439427 /* SessionSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionSetupView.swift; sourceTree = "<group>"; };
+		67450E80A3EA93F6A388ADFF /* ADIFFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ADIFFormatter.swift; sourceTree = "<group>"; };
+		774047CB9DC8F44556FC440C /* BandLookupTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BandLookupTests.swift; sourceTree = "<group>"; };
+		7934A65769964A77A98A4F31 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7F814EDDCFD1CB2B050F103C /* TranscriptionResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptionResult.swift; sourceTree = "<group>"; };
+		7F87DB33569335C321240ADE /* TranscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptionView.swift; sourceTree = "<group>"; };
+		8446116D1E52A798DAE28712 /* VoxLog.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = VoxLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D3A38AD749A454571214D9C /* ADIFFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ADIFFormatterTests.swift; sourceTree = "<group>"; };
+		9E53F0BBE70E430CC0469D17 /* VoxLogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoxLogApp.swift; sourceTree = "<group>"; };
+		A775E07BBBBF5F9137EEDB0A /* BandLookup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BandLookup.swift; sourceTree = "<group>"; };
+		AEC3BA65590F0D757AF9B854 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BAF98B48BE16C92DCF4BBDCD /* QSOEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QSOEntry.swift; sourceTree = "<group>"; };
+		C9DF9DFC90ABF14A86FD8177 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		CD0A2FFA6613C8E174D7AA21 /* VoxLogTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = VoxLogTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4D3FB634562AFFA1D7A8605 /* POTASession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = POTASession.swift; sourceTree = "<group>"; };
+		F6B8A4D023DAC4F5832A5C81 /* CallsignExtractorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallsignExtractorTests.swift; sourceTree = "<group>"; };
+		F8D618CD97DD297ED1132F11 /* AudioCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCaptureService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		18D00AAD0CAB68DD3EB607B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0C265B64A0F95E06905AF80 /* WhisperKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1EB9697BC3AEBCD6E9330564 /* VoxLog */ = {
+			isa = PBXGroup;
+			children = (
+				AEC3BA65590F0D757AF9B854 /* Assets.xcassets */,
+				9E53F0BBE70E430CC0469D17 /* VoxLogApp.swift */,
+				D2C08AE258992223D9EE7C50 /* Models */,
+				5DDAA4D96A0B341BA98CA12A /* Services */,
+				AA0B16E6D2702ABE14C8D7C6 /* Utilities */,
+				BD91C9AA740E196DF3877A4E /* Views */,
+			);
+			path = VoxLog;
+			sourceTree = "<group>";
+		};
+		5DDAA4D96A0B341BA98CA12A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F8D618CD97DD297ED1132F11 /* AudioCaptureService.swift */,
+				1FDAB9EEB3EE9418FB018BD0 /* CallsignExtractor.swift */,
+				53F041295F30754122C2B77B /* POTALog.swift */,
+				0D839ED9DF2B196CD9116544 /* TranscriptionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		82401D1773A7AED2400F4772 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8446116D1E52A798DAE28712 /* VoxLog.app */,
+				CD0A2FFA6613C8E174D7AA21 /* VoxLogTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA0B16E6D2702ABE14C8D7C6 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				67450E80A3EA93F6A388ADFF /* ADIFFormatter.swift */,
+				A775E07BBBBF5F9137EEDB0A /* BandLookup.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		BD91C9AA740E196DF3877A4E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7934A65769964A77A98A4F31 /* ContentView.swift */,
+				C9DF9DFC90ABF14A86FD8177 /* ExportView.swift */,
+				4BDBCFA820189CB9D44D93D1 /* LogListView.swift */,
+				5B4655D6DDFECDE630439427 /* SessionSetupView.swift */,
+				7F87DB33569335C321240ADE /* TranscriptionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D2BB147D9FBE5D7E86E46513 /* VoxLogTests */ = {
+			isa = PBXGroup;
+			children = (
+				9D3A38AD749A454571214D9C /* ADIFFormatterTests.swift */,
+				774047CB9DC8F44556FC440C /* BandLookupTests.swift */,
+				F6B8A4D023DAC4F5832A5C81 /* CallsignExtractorTests.swift */,
+			);
+			path = VoxLogTests;
+			sourceTree = "<group>";
+		};
+		D2C08AE258992223D9EE7C50 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F4D3FB634562AFFA1D7A8605 /* POTASession.swift */,
+				BAF98B48BE16C92DCF4BBDCD /* QSOEntry.swift */,
+				7F814EDDCFD1CB2B050F103C /* TranscriptionResult.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D81B1DFDDC48DDAE6F40F92C = {
+			isa = PBXGroup;
+			children = (
+				1EB9697BC3AEBCD6E9330564 /* VoxLog */,
+				D2BB147D9FBE5D7E86E46513 /* VoxLogTests */,
+				82401D1773A7AED2400F4772 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		877062E9634FEDE20E7821DD /* VoxLogTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3DE4EFA5232231252ECC6E96 /* Build configuration list for PBXNativeTarget "VoxLogTests" */;
+			buildPhases = (
+				A3C8702F31DA002D10072EA6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7A7C28F706EE9058D1AB6AA6 /* PBXTargetDependency */,
+			);
+			name = VoxLogTests;
+			packageProductDependencies = (
+			);
+			productName = VoxLogTests;
+			productReference = CD0A2FFA6613C8E174D7AA21 /* VoxLogTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9B6D3848A6E7EF8D30641CE0 /* VoxLog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2C6C1195A04C2D7E10C58F1 /* Build configuration list for PBXNativeTarget "VoxLog" */;
+			buildPhases = (
+				F7FFABA9ADC397BEF652CEBB /* Sources */,
+				F7A7B6A999953F30DE64BEE8 /* Resources */,
+				18D00AAD0CAB68DD3EB607B3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VoxLog;
+			packageProductDependencies = (
+				5DC4750F044A02E9FA82BE3A /* WhisperKit */,
+			);
+			productName = VoxLog;
+			productReference = 8446116D1E52A798DAE28712 /* VoxLog.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5341B219C400AEADC762CE05 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					9B6D3848A6E7EF8D30641CE0 = {
+						DevelopmentTeam = N3397MADHZ;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 39E4B0DF4DE603096E0D9B72 /* Build configuration list for PBXProject "VoxLog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D81B1DFDDC48DDAE6F40F92C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				ABD8B35AFFF5070AECB94758 /* XCRemoteSwiftPackageReference "WhisperKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 82401D1773A7AED2400F4772 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9B6D3848A6E7EF8D30641CE0 /* VoxLog */,
+				877062E9634FEDE20E7821DD /* VoxLogTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F7A7B6A999953F30DE64BEE8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03614E23E6181FB3C3F1990A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A3C8702F31DA002D10072EA6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F60D9A095061CAAF736865E8 /* ADIFFormatterTests.swift in Sources */,
+				266FAE1DFED714B35E23A54B /* BandLookupTests.swift in Sources */,
+				1A149F337253D12C3EE0430A /* CallsignExtractorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7FFABA9ADC397BEF652CEBB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B9B68977152B0948124C2AA /* ADIFFormatter.swift in Sources */,
+				7525F3D3BF1C1DAB3AAD11B9 /* AudioCaptureService.swift in Sources */,
+				17A858832448B6F25307D0AF /* BandLookup.swift in Sources */,
+				0B1B16D29EE384E77E126C34 /* CallsignExtractor.swift in Sources */,
+				7CBD2A5270D22373ED91E115 /* ContentView.swift in Sources */,
+				706A757C03B91FE9DF3824B8 /* ExportView.swift in Sources */,
+				F33806DEA7A90C03F71815C1 /* LogListView.swift in Sources */,
+				38F5DF97FB06C076BBBEF8CF /* POTALog.swift in Sources */,
+				81E961AE883FEA1148B8FD14 /* POTASession.swift in Sources */,
+				818AC6702FAD7B3676A0CC13 /* QSOEntry.swift in Sources */,
+				19AB22CF952CE93BCF5F4EB1 /* SessionSetupView.swift in Sources */,
+				64B52DC1205633504DBDE385 /* TranscriptionResult.swift in Sources */,
+				A0F59F3AEA824D25C9464C79 /* TranscriptionService.swift in Sources */,
+				3A66583691EF9B17AB332D3F /* TranscriptionView.swift in Sources */,
+				FD116D20B0837387BD89EDBF /* VoxLogApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7A7C28F706EE9058D1AB6AA6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9B6D3848A6E7EF8D30641CE0 /* VoxLog */;
+			targetProxy = 8158C7026E2DAA921D7F9369 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		17C4572FAD12FC9DB68CE653 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = N3397MADHZ;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "VoxLog needs microphone access to listen to radio audio and transcribe callsigns.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ny4i.VoxLog;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6750F833489222E618D024CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8C33EF65E45C7017FD7B46A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = N3397MADHZ;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "VoxLog needs microphone access to listen to radio audio and transcribe callsigns.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ny4i.VoxLog;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		98E5EC76E3A52DB48E1A3439 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ny4i.VoxLogTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VoxLog.app/VoxLog";
+			};
+			name = Release;
+		};
+		A4C1FE95442821B9B218139F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ny4i.VoxLogTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VoxLog.app/VoxLog";
+			};
+			name = Debug;
+		};
+		AA4DA265B737836A5CAC1863 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		39E4B0DF4DE603096E0D9B72 /* Build configuration list for PBXProject "VoxLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6750F833489222E618D024CF /* Debug */,
+				AA4DA265B737836A5CAC1863 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3DE4EFA5232231252ECC6E96 /* Build configuration list for PBXNativeTarget "VoxLogTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4C1FE95442821B9B218139F /* Debug */,
+				98E5EC76E3A52DB48E1A3439 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B2C6C1195A04C2D7E10C58F1 /* Build configuration list for PBXNativeTarget "VoxLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17C4572FAD12FC9DB68CE653 /* Debug */,
+				8C33EF65E45C7017FD7B46A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		ABD8B35AFFF5070AECB94758 /* XCRemoteSwiftPackageReference "WhisperKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/argmaxinc/WhisperKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.18.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5DC4750F044A02E9FA82BE3A /* WhisperKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ABD8B35AFFF5070AECB94758 /* XCRemoteSwiftPackageReference "WhisperKit" */;
+			productName = WhisperKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5341B219C400AEADC762CE05 /* Project object */;
+}

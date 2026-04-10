@@ -1,0 +1,41 @@
+name: VoxLog
+options:
+  bundleIdPrefix: com.ny4i
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+
+packages:
+  WhisperKit:
+    url: https://github.com/argmaxinc/WhisperKit
+    from: "0.18.0"
+
+targets:
+  VoxLog:
+    type: application
+    platform: iOS
+    sources:
+      - VoxLog
+    settings:
+      base:
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "VoxLog needs microphone access to listen to radio audio and transcribe callsigns."
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        SWIFT_VERSION: "6.0"
+        PRODUCT_BUNDLE_IDENTIFIER: com.ny4i.VoxLog
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: N3397MADHZ
+    dependencies:
+      - package: WhisperKit
+
+  VoxLogTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - VoxLogTests
+    dependencies:
+      - target: VoxLog
+    settings:
+      base:
+        SWIFT_VERSION: "6.0"
